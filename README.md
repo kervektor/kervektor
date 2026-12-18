@@ -1,46 +1,46 @@
-
 <div align="center">
 
 # KerVektor
 
 **Linux · Python · C · Hyprland**
 
-Тёмный код для светлых идей.
+Dark code for bright ideas.
 
 </div>
+
 ---
 
-## Обо мне
+## About me
 
-- 🐧 Linux и Hyprland — мой рабочий стол
-- 🎮 Minecraft — полигон для скриптов и автоматизации
-- 🎬 Веду YouTube-канал про код, Linux и игры
-- 🧠 Копаюсь в системах: от Bash до C
+- 🐧 Linux and Hyprland — my daily setup
+- 🎮 Minecraft — a playground for scripts and automation
+- 🎬 Running a YouTube channel about code, Linux and games
+- 🧠 Digging into systems: from Bash to C
 
-## Что использую
+## Stack
 
-| Область | Инструменты |
+| Area | Tools |
 |---|---|
-| **Сейчас** | Python, Bash, Lua, Git, Linux |
-| **Изучаю** | C, Rust |
-| **Среда** | Hyprland, Neovim, tmux, Textual |
+| **Current** | Python, Bash, Lua, Git, Linux |
+| **Learning** | C, Rust |
+| **Environment** | Hyprland, Neovim, tmux, Textual |
 
-## Проекты
+## Projects
 
 ### 🎮 Minecraft Panel
-TUI-панель для управления Minecraft-сервером: запуск, консоль, мониторинг RAM/CPU, установка плагинов с Modrinth.
+TUI panel for managing a Minecraft server: start/stop, live console, RAM/CPU monitoring, plugin installation from Modrinth.
 
-→ [Репозиторий](https://github.com/kervektor/mc-panel)
+→ [Repository](https://github.com/kervektor/mc-panel)
 
-## Контакты
+## Contacts
 
-- **YouTube**: [https://www.youtube.com/@KerVektor]
-- **GitHub**: [github.com/kervektor]
+- **YouTube**: [KerVektor](https://www.youtube.com/@KerVektor)
+- **GitHub**: [kervektor](https://github.com/kervektor)
 
 ---
 
 <div align="center">
 
-*«Не важно, на чём ты пишешь. Важно — что ты делаешь.»*
+*“It doesn't matter what you write on. What matters is what you build.”*
 
 </div>
