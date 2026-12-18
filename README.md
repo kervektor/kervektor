@@ -30,7 +30,7 @@ Dark code for bright ideas.
 ### 🎮 Minecraft Panel
 TUI panel for managing a Minecraft server: start/stop, live console, RAM/CPU monitoring, plugin installation from Modrinth.
 
-→ [Repository](https://github.com/kervektor/mc-panel)
+→ [Repository](https://github.com/kervektor/McPanel)
 
 ## Contacts
 
