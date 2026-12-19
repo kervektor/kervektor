@@ -21,8 +21,8 @@ Dark code for bright ideas.
 
 | Area | Tools |
 |---|---|
-| **Current** | Python, Bash, Lua, Git, Linux |
-| **Learning** | C, Rust |
+| **Current** | nothing |
+| **Learning** | C, Rust, Lua, Python, Bash, Git, Linux |
 | **Environment** | Hyprland, Neovim, tmux, Textual |
 
 ## Projects
